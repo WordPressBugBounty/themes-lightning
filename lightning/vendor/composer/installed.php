@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'vektor-inc/lightning',
-        'pretty_version' => '15.43.0',
-        'version' => '15.43.0.0',
-        'reference' => '5af082dbd96e000a00aaa4d849c09f63e905475b',
+        'pretty_version' => '15.44.0',
+        'version' => '15.44.0.0',
+        'reference' => '900e6095f0d3733ddefbc93527fdf96eb18f3b0a',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'vektor-inc/lightning' => array(
-            'pretty_version' => '15.43.0',
-            'version' => '15.43.0.0',
-            'reference' => '5af082dbd96e000a00aaa4d849c09f63e905475b',
+            'pretty_version' => '15.44.0',
+            'version' => '15.44.0.0',
+            'reference' => '900e6095f0d3733ddefbc93527fdf96eb18f3b0a',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
@@ -38,9 +38,9 @@
             'dev_requirement' => false,
         ),
         'vektor-inc/vk-breadcrumb' => array(
-            'pretty_version' => '0.2.9',
-            'version' => '0.2.9.0',
-            'reference' => '6771166e7b298697685c52ea69c0f02c9333cc29',
+            'pretty_version' => '0.2.11',
+            'version' => '0.2.11.0',
+            'reference' => '02ab1a919a175d9cc0f0450bc3f594daf4894f0e',
             'type' => 'library',
             'install_path' => __DIR__ . '/../vektor-inc/vk-breadcrumb',
             'aliases' => array(),
